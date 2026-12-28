@@ -15,7 +15,7 @@ thumbnail: /old-stuff/gournal/gournal.png
 
 ## Overview
 
-Gournal is a note-taking application written for usage on Tablet-PCs (such as the [Toshiba M200](../laptop/toshiba_m200.html))
+Gournal is a note-taking application written for usage on Tablet-PCs (such as the [Toshiba M200](/laptop/toshiba-portege-m200/))
 It's designed for usage with a stylus, not a mouse or keyboard.
 It does _not_ have handwriting recognition but can be used in co-ordination with xstroke to accept text.
 Gournal is written in perl using [gtk2-perl](http://gtk2-perl.sourceforge.net/) so you will need gtk2-perl along with the gladexml and gnomecanvas modules of gtk2-perl.

@@ -39,7 +39,7 @@ Documentation is available as html or PDF format for printing
 The PDF file contains all the available documentation including installation, developer documentation and full documentation of every function, method and structure
 The HTML version only contains a reference to the functions, methods and structures but is hyperlinked
 Neither are included in the tar-ball so if you want them, download them from below
-[HTML Documentation](/files/reqtool/docs/index.html) [PDF Documentation](/files/reqtool/docs/reqtool.pdf)
+[HTML Documentation](/old-stuff/reqtool/docs/index.html) [PDF Documentation](/old-stuff/reqtool/docs/reqtool.pdf)
 
 Reqtool was written by Chris Debenham [(mail me)](mailto:chris@adebenham.com) and was originally based on the great work by the authors of Reqng which was inturn based on req but contains no code from those original programs in the end.
 

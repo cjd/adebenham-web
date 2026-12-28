@@ -10,13 +10,13 @@ url: /blog/2010/01/30/peggy-2-snake/
 ---
 For Christmas my wife gave me a [peggy 2](http://evilmadscience.com/tinykitlist/75) and I finally got around to building it.
 
-\[caption id="attachment\_14" align="aligncenter" width="199" caption="Peggy 2 running Snake"\] [![Peggy 2 running Snake](/posts/media/peggy/Peggy2_snake-199x300.jpg)](/posts/media/peggy/Peggy2_snake.jpg)\[/caption\]
+{{< figure src="/posts/media/peggy/Peggy2_snake.jpg" link="/posts/media/peggy/Peggy2_snake.jpg" width="199" alt="Peggy 2 running Snake" caption="Peggy 2 running Snake" >}}
 
 It has 24x25 White LEDs with a row of 25 Red LEDs across the bottom.
 
 By having that bottom row a different colour I can use that section for displaying score or other information
 
-The first application I wrote for it the good old game of 'Snake'.   After writing a quick version of the game I realised it needed a bit more 'flair' and so added the ability to display an intro screen and score screen.   To make this easier I wrote a bunch of utility functions to display characters that are stored in an array. I'll describe how this works in a separate post as \[intlink id="15" type="post"\]Peggy 2 Character display\[/intlink\].
+The first application I wrote for it the good old game of 'Snake'.   After writing a quick version of the game I realised it needed a bit more 'flair' and so added the ability to display an intro screen and score screen.   To make this easier I wrote a bunch of utility functions to display characters that are stored in an array. I'll describe how this works in a separate post as [Peggy 2 Character display](/blog/2010/01/30/peggy-2-character-display/).
 
 The game has multiple levels (where walls are put up in different spots and the speed is increased).   All up the program takes up 5258 bytes so fits on an atmega168 with room to spare.
 

@@ -24,7 +24,7 @@ Here are videos of my lights this year.
 
 ### What's This
 
-{{< youtube x7f\_\_Oqsb3U >}}
+{{< youtube x7f__Oqsb3U >}}
 
 ### Wizards of Winter
 

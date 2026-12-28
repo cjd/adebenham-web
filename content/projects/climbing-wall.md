@@ -16,7 +16,7 @@ A section is cutout from the left side which is there to clear a window on my ga
 
 ## Wall plans
 
-The wall plans are in dxf format and were created using [QCad](www.qcad.org) on Solaris.
+The wall plans are in dxf format and were created using [QCad](https://www.qcad.org) on Solaris.
 All up the wall (excluding holds) cost me about $AU400.
 
 [Original Framing Plans - DXF](/files/climb/Wall_frame.dxf)\

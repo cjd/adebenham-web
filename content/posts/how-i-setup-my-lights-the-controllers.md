@@ -9,7 +9,7 @@ url: /blog/2016/12/how-i-setup-my-lights-the-controllers/
 ---
 In the last few weeks I've had a number of people asking about how the light show is done so I thought it might be nice to document how my lights are setup during the day using photos.
 
-To see the display in action and to download all of the xLights sequences see the [2016 Debenham Lights](/blog/2016/12/2016-christmas-lights/) post.
+To see the display in action and to download all of the xLights sequences see the [2016 Debenham Lights](/blog/2016/12/05/2016-christmas-lights/) post.
 
 I'm going to write a series of posts showing how the controllers are setup, how the megatree is setup etc
 

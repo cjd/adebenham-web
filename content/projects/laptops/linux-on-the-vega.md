@@ -25,7 +25,7 @@ Install is via nandroid.sh
 
 * [nandroid.sh](/files/vega/nandroid.sh)
 * [initrd.img-2.6.32-custom](/files/vega/initrd.img-2.6.32-custom)
-* [vega_root.tgz](/files/vega/vega_root.tgz)
+* vega_root.tgz *(no longer available)*
 * [linux-kern.img](/files/vega/linux-kern.img)
 * [thumbnail](/files/vega/thumbnail)
 * [zImage](/files/vega/zImage)
