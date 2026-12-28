@@ -47,7 +47,7 @@ Gournal has the following tools:
 
 Download Gournal 0.5.1 (Printing release) from here [gournal\_0.5.1-1.tar.gz](/debian/gournal_0.5.1-1.tar.gz)
 Debian package: [gournal\_0.5.1-1\_all.deb](/debian/gournal_0.5.1-1_all.deb) _note: under [Debian](http://www.debian.org/) you need to have the following packages installed: libgtk2-perl, libgtk2-gladexml-perl, libgnome2-canvas-perl, libcompress-zlib-perl, libgnome2-print-perl and libxml-mini-perl_. Use equivalent packages for other distros
-A Debian package is available from my repository. Add ```deb http://staging.adebenham.com/debian/ ./``` to your sources.list and then install ```gournal```
+A Debian package is available from my repository. Add ```deb https://adebenham.com/debian/ ./``` to your sources.list and then install ```gournal```
 
 ## Credits
 

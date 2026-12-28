@@ -15,7 +15,7 @@ Since I have the ability to have multiple buffers I can now transition between b
 There are 8 transitions - wipe left/right/up/down, box in/out and cross in/out
 The following video demonstrates some of the transitions
 It is my sons first birthday in a few days so I thought it nice to create a moving sign for his party :)
-\[youtube\_sc url="s4Qjski-WMY"\]
+{{< youtube s4Qjski-WMY >}}
 
 For the hardware I mounted the displays on a wooden frame (hold on by hot-glue) and then routed power down each side and signal was daisy-chained from bottom-right (bottom-left in photo) to each display.
 [![](/posts/media/DMD_Display_layout.jpg)](/posts/media/DMD_Display_layout.jpg)

@@ -17,4 +17,4 @@ I have updated the examples included in the original library to use these new fu
 
 The library can be downloaded from [github.com/cjd/DMD](https://github.com/cjd/DMD)
 See [freetronics forum for my DMD library](http://forum.freetronics.com/viewtopic.php?f=26&t=153)
-\[youtube\_sc url="5DLmWrpV-3M"\]
+{{< youtube 5DLmWrpV-3M >}}

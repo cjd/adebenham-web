@@ -18,4 +18,4 @@ Thanks to Mobilediesel it now also doesn't create the temporary xslt file and th
 
 The updated script can be downloaded as [bashpodder.sh](/files/bashpodder/bashpodder.sh) and an example config file as [.bashpodder](/files/bashpodder/.bashpodder)
 
-For more details on the script see the original post \[intlink id="8" type="post"\]here\[/intlink\]
+For more details on the script see the original post [here](/blog/2009/03/19/console-based-podcatcher/)

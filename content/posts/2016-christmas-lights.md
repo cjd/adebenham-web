@@ -8,24 +8,24 @@ url: /blog/2016/12/05/2016-christmas-lights/
 
 ---
 All my sequences for this year are sitting at
-/lights/xLights-2016/
+/files/lights/xLights-2016/
 If you wish to use them on your own display you will probably need my [xlights\_rgbeffect.xml](/files/lights/xLights-2016/xlights_rgbeffects.xml) to import them properly.
 
 There are videos for them all now on [Youtube](https://www.youtube.com/watch?v=IgZOQO2vebI&list=PLL8pjo9GO0Q-04uJywpfBSpMvaRqHFNrV&index=8) and on [facebook/](https://www.facebook.com/debenhamlights/)
 
 #### Everything is awesome
 
-{{< youtube s3U0\_QWeN\_o >}}
+{{< youtube s3U0_QWeN_o >}}
 [xLights sequence download](/files/lights/xLights-2016/Everything_is_awesome.xml) [Edited music download](/files/lights/xLights-2016/Music/everything_is_awesome.mp3)
 
 #### Christmas parody mashup
 
-{{< youtube 9Ju6Z\_iFUCs >}}
+{{< youtube 9Ju6Z_iFUCs >}}
 [xLights sequence download](/files/lights/xLights-2016/Christmas_Parody.xml) [Edited music download](/files/lights/xLights-2016/Music/Christmas_Parody.mp3)
 
 #### Star Wars funk (thanks to loganc)
 
-{{< youtube 8miazHYeh\_g >}}
+{{< youtube 8miazHYeh_g >}}
 [xLights sequence download](/files/lights/xLights-2016/Star_Wars_Funk.xml) [Edited music download](/files/lights/xLights-2016/Music/07%20Star%20Wars%20Funk%20final.mp3)
 
 #### Carol of the Bells

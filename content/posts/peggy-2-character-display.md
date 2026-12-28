@@ -8,7 +8,7 @@ title: Peggy 2 Character display
 url: /blog/2010/01/30/peggy-2-character-display/
 
 ---
-As mentioned in the  \[intlink id="13" type="post"\]Peggy 2 Snake\[/intlink\] post I wrote a bunch of small utility functions to display a string on the peggy 2.
+As mentioned in the [Peggy 2 Snake](/blog/2010/01/30/peggy-2-snake/) post I wrote a bunch of small utility functions to display a string on the peggy 2.
 
 Each character is stored as a 24-bit number (held in a 32bit uint32) where each 4 bits indicates the on/off status for a row of 4 pixels. This results in allowing for a 4x6 pixel character
 
@@ -24,7 +24,7 @@ For example the character for the number '0' is stored as 0x699996 which when sp
 ```
 
 By doing this I can store 0-9 and A-Z in only 144bytes.
-To save RAM I put this in program memory using: PROGMEM prog\_uint32\_t chars\[37\] ï»¿
+To save RAM I put this in program memory using: PROGMEM prog\_uint32\_t chars\[37\]
 
 To write a character to the display I use a function "show\_char" (note I use a special function 'setPixel' to set the individual pixels to a certain brightness level - but if you are not using grayscale then the call can be replaced by standard frame.SetPixel calls)
 
