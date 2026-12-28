@@ -1,11 +1,10 @@
 publishDir: /home/cjd/Sync/Website/adebenham/
 baseURL: https://adebenham.com/
 locale: en-AU
-title: Dual Elephants - Chris Debenhams homepage
+title: Dual Elephants - Chris Debenham's homepage
 theme: mainroad
 timezone: Australia/Sydney
 enableRobotsTXT: true
-site_logo: /images/DE_Logo.png
 minify:
   disableXML: false
   disableHTML: false
@@ -22,15 +21,9 @@ params:
     name: Chris Debenham
     email: chris@adebenham.com
   description: Always keep a spare for redundancy
-  defaultTheme: auto
-  disableThemeToggle: false
-  showShareButtons: true
-  showReadingTime: true
-  showToc: true
-  showBreadCrumbs: true
-  showCodeCopyButtons: true
+  images:
+    - /images/DE_Logo.png
   comments: false
-  hideFooter: false
   opengraph: true
   schema: true
   toc: true
@@ -38,13 +31,12 @@ params:
   readmore: true
   logo:
     image: /images/DE_Logo.png
-    title: false
   style:
     vars:
       highlightColor: "#8888FF"
       fontFamilyPrimary: "'Open Sans', Helvetica, Arial, sans-serif"
       # Secondary font-family set responsible for pre, code, kbd, and samp tags font
-    fontFamilySecondary: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace"
+      fontFamilySecondary: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace"
 
   customCSS:
     - /css/custom.css
@@ -57,9 +49,6 @@ params:
       - social
       - taglist
       - recent
-  assets:
-    favicon: /favicon.ico
-    disableHLJS: true
   widgets:
     social:
       github: cjd

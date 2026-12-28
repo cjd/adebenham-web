@@ -12,7 +12,7 @@ thumbnail: /images/lcdproc.png
 LCDproc is a small piece of software that displays real-time system information from your machine on a LCD and is available at [http://lcdproc.org/](http://lcdproc.org/)
 The server is capable of running on pretty much any posix (or-similar) system while the lcdproc client can get info for Linux, Solaris, xBSD and a few other OS's
 
-I have written two clients for the lcdproc server, one which displays/controls [MP3Box](../mp3sb/) while the other displays your online buddies from [Gaim](http://gaim.sourceforge.net/)
+I have written two clients for the lcdproc server, one which displays/controls [MP3Box](/old-stuff/mp3sb/) while the other displays your online buddies from [Gaim](http://gaim.sourceforge.net/)
 
 ## Client for MP3Box
 

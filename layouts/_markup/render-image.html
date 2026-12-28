@@ -1,0 +1,26 @@
+{{- $u := urls.Parse .Destination -}}
+{{- $src := .Destination -}}
+{{- $img := "" -}}
+{{- if not $u.IsAbs -}}
+  {{- $path := strings.TrimPrefix "./" $u.Path -}}
+  {{- with .PageInner.Resources.Get $path -}}
+    {{- $img = . -}}
+  {{- else -}}
+    {{- with resources.Get $path -}}
+      {{- $img = . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if and $img (ne $img.MediaType.SubType "svg") (ne $img.MediaType.SubType "gif") -}}
+  {{- $processed := $img -}}
+  {{- if gt $img.Width 1200 -}}
+    {{- $processed = $img.Resize "1200x webp" -}}
+  {{- else if ne $img.MediaType.SubType "webp" -}}
+    {{- $processed = $img.Process "webp" -}}
+  {{- end -}}
+  <img src="{{ $processed.RelPermalink }}" width="{{ $processed.Width }}" height="{{ $processed.Height }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy" decoding="async">
+{{- else if $img -}}
+  <img src="{{ $img.RelPermalink }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy" decoding="async">
+{{- else -}}
+  <img src="{{ $src | safeURL }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy" decoding="async">
+{{- end -}}

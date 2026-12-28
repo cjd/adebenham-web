@@ -1,9 +1,8 @@
 ---
-title: "Search" # in any language you want
-layout: "search" # necessary for search
+title: "Search"
+layout: "search"
 summary: "Search"
 url: "/search/"
-placeholder: "placeholder text in search input box"
 menu:
   main:
     name: Search
@@ -14,38 +13,34 @@ menu:
 <script src="/pagefind/pagefind-ui.js"></script>
 <div id="search"></div>
 <script>
-  function waitForElm(selector) {
+  function waitForElm(root, selector) {
     return new Promise(resolve => {
-        if (document.querySelector(selector)) {
-            return resolve(document.querySelector(selector));
+      const existing = root.querySelector(selector);
+      if (existing) {
+        return resolve(existing);
+      }
+
+      const observer = new MutationObserver(() => {
+        const match = root.querySelector(selector);
+        if (match) {
+          resolve(match);
+          observer.disconnect();
         }
+      });
 
-        const observer = new MutationObserver(mutations => {
-            if (document.querySelector(selector)) {
-                resolve(document.querySelector(selector));
-                observer.disconnect();
-            }
-        });
-
-        observer.observe(document.body, {
-            childList: true,
-            subtree: true
-        });
+      observer.observe(root, { childList: true, subtree: true });
     });
   }
 
-  const queryString = window.location.search;
-  const urlParams = new URLSearchParams(queryString);
-  const searchString = urlParams.get("q");
-  // initialize Pagefind UI
-  window.addEventListener('DOMContentLoaded', (event) => {
-    let pagefind = new PagefindUI({ element: "#search" });
+  const searchString = new URLSearchParams(window.location.search).get("q");
+  window.addEventListener("DOMContentLoaded", () => {
+    const searchRoot = document.getElementById("search");
+    const pagefind = new PagefindUI({ element: "#search" });
     if (searchString) {
       pagefind.triggerSearch(searchString);
     }
-  });
-  // setting the focus into the generated INPUT field as it appears
-  waitForElm(".pagefind-ui__search-input").then((elm) => {
-    elm.focus();
+    waitForElm(searchRoot, ".pagefind-ui__search-input").then((elm) => {
+      elm.focus();
+    });
   });
 </script>

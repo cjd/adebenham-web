@@ -14,7 +14,7 @@ thumbnail: /images/MTPsync.png
 ---
 MTPSync is used to syncronize files/music with a MTP device (as supported by [libmtp](http://libmtp.sourceforge.net/))
 
-**Current Version: _0.8_** **Download:** [mtpsync\_0.8.orig.tar.gz](../debian/mtpsync_0.8.orig.tar.gz) [mtpsync\_0.8-1\_amd64.deb](../debian/mtpsync_0.8-1_amd64.deb)
+**Current Version: _0.8_** **Download:** [mtpsync\_0.8.orig.tar.gz](/debian/mtpsync_0.8.orig.tar.gz) [mtpsync\_0.8-1\_amd64.deb](/debian/mtpsync_0.8-1_amd64.deb)
 
 ### Currently implemented
 

@@ -1,0 +1,57 @@
+{{- $u := urls.Parse .Destination -}}
+{{- $href := .Destination -}}
+{{- $isExternal := and $u.IsAbs (or (eq $u.Scheme "http") (eq $u.Scheme "https")) -}}
+{{- if and (not $isExternal) (not $u.IsAbs) $u.Path -}}
+  {{- $path := strings.TrimPrefix "./" $u.Path -}}
+  {{- $target := "" -}}
+  {{- with .PageInner.GetPage $path -}}
+    {{- $target = . -}}
+  {{- else -}}
+    {{- with .PageInner.Resources.Get $path -}}
+      {{- $target = . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if $target -}}
+    {{- $href = $target.RelPermalink -}}
+    {{- with $u.RawQuery -}}
+      {{- $href = printf "%s?%s" $href . -}}
+    {{- end -}}
+    {{- with $u.Fragment -}}
+      {{- $href = printf "%s#%s" $href . -}}
+    {{- end -}}
+  {{- else -}}
+    {{- $found := or (fileExists (path.Join "static" $u.Path)) (fileExists (path.Join "content" $u.Path)) -}}
+    {{- if not $found -}}
+      {{- $norm := strings.TrimSuffix "/" $u.Path -}}
+      {{- range site.Pages -}}
+        {{- if eq (strings.TrimSuffix "/" .RelPermalink) $norm -}}
+          {{- $found = true -}}
+          {{- break -}}
+        {{- end -}}
+        {{- range .Aliases -}}
+          {{- if eq (strings.TrimSuffix "/" .) $norm -}}
+            {{- $found = true -}}
+            {{- break -}}
+          {{- end -}}
+        {{- end -}}
+        {{- if $found -}}
+          {{- break -}}
+        {{- end -}}
+        {{- range .Resources -}}
+          {{- if eq .RelPermalink $u.Path -}}
+            {{- $found = true -}}
+            {{- break -}}
+          {{- end -}}
+        {{- end -}}
+        {{- if $found -}}
+          {{- break -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if not $found -}}
+      {{- warnf "render-link: unresolved internal link %q on %s" .Destination .Page.Path -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<a href="{{ $href | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $isExternal }} rel="noopener"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- /* Remove trailing newline */ -}}
