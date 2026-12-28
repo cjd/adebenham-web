@@ -24,4 +24,4 @@ I cut the sides out of a sheet of melamine MDF and assembled by connecting with 
 
 Here is the final result:  
 
-[![Image of lights box](http://farm4.static.flickr.com/3644/3385976155_24fe88d5c0.jpg?v=0)](http://www.flickr.com/photos/74003126@N00/3385976155/)  
+[![Image of lights box](/posts/media/arduino-lights/box.jpg)](/posts/media/arduino-lights/box.jpg)  
