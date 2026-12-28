@@ -1,0 +1,32 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+Format: 1.7
+Date: Fri, 15 Jun 2007 12:19:10 +1000
+Source: mtpfs
+Binary: mtpfs
+Architecture: source i386
+Version: 0.6-1
+Distribution: unstable
+Urgency: low
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <chris@adebenham.com>
+Description: 
+ mtpfs      - <insert up to 60 chars description>
+Changes: 
+ mtpfs (0.6-1) unstable; urgency=low
+ .
+   * Initial release (Closes: #nnnn)  <nnnn is the bug number of your ITP>
+Files: 
+ 44e24aea2a35fa7bf1a24554c82e973c 560 unknown extra mtpfs_0.6-1.dsc
+ 2d607663e36b1c0fac5620209e7f3ab0 91043 unknown extra mtpfs_0.6.orig.tar.gz
+ 1f0800880df9a81c31b7bcbc88edce3b 8251 unknown extra mtpfs_0.6-1.diff.gz
+ 6826e86024abd81286255d183417957e 16082 unknown extra mtpfs_0.6-1_i386.deb
+
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.6 (GNU/Linux)
+
+iD8DBQFGcfeOenvI4bc00fURAmF1AKDRuogm+DX/ocrGYT+acGeiet7A9gCeLtyL
+nGL/FDmu4jbNauq5o/nfgD0=
+=uf4i
+-----END PGP SIGNATURE-----

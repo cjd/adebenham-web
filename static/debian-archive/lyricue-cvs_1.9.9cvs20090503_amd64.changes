@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+Format: 1.8
+Date: Sun, 03 May 2009 21:21:00 +1000
+Source: lyricue-cvs
+Binary: lyricue-cvs
+Architecture: source all
+Version: 1:1.9.9cvs20090503
+Distribution: unstable
+Urgency: high
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <chris@adebenham.com>
+Description: 
+ lyricue-cvs - The GNU Lyric Display System
+Changes: 
+ lyricue-cvs (1:1.9.9cvs20090503) unstable; urgency=high
+ .
+   * Fix preferences saving - data loss previously possible
+   * Add shadow to clutter server
+   * Change transition time to 1 sec (from .5 sec)
+   * Fix bg preview handling
+Checksums-Sha1: 
+ 9190dc9f38c1bb311424ef59b14003cf01f7e513 786 lyricue-cvs_1.9.9cvs20090503.dsc
+ 4bd425f3aff9111f43c3653277380550123d3fc2 734365 lyricue-cvs_1.9.9cvs20090503.tar.gz
+ 38b5c64950e6a3e89e0c6f668e92040d4bda1b47 170014 lyricue-cvs_1.9.9cvs20090503_all.deb
+Checksums-Sha256: 
+ b13a8a2a619cb8e2626608d609aacbde9e82789ab54c9e7100a4967b37d1f199 786 lyricue-cvs_1.9.9cvs20090503.dsc
+ 10f34e0ce91fc5a9ccbacdc8d09541b88995fbbc599d316e8bdab5855352361f 734365 lyricue-cvs_1.9.9cvs20090503.tar.gz
+ e22419571d5f54e9e95fec40e7bb261a8e870b661ab30456bb57ffc5df91c5ca 170014 lyricue-cvs_1.9.9cvs20090503_all.deb
+Files: 
+ a1f1c99c7ae116d7edce3e9b8b5bd94b 786 x11 optional lyricue-cvs_1.9.9cvs20090503.dsc
+ 9f46f1449afd8454ea89b81a3529200f 734365 x11 optional lyricue-cvs_1.9.9cvs20090503.tar.gz
+ d9d8c89720e3a71a462e26ca1747eb1e 170014 x11 optional lyricue-cvs_1.9.9cvs20090503_all.deb
+
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.9 (GNU/Linux)
+
+iEYEARECAAYFAkn9fsQACgkQenvI4bc00fWLigCeMw/f2RK2578G/X4A75qC6Ter
+WSoAn1m5v7KbA6AaOxg76Vg87Cah2Vzv
+=fRW3
+-----END PGP SIGNATURE-----

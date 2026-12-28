@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+Format: 1.7
+Date: Wed, 12 November 2007 17:30:00 +1000
+Source: lyricue-cvs
+Binary: lyricue-cvs
+Architecture: source all
+Version: 1:1.9.7cvs20071114
+Distribution: unstable
+Urgency: medium
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <chris@adebenham.com>
+Description: 
+ lyricue-cvs - The GNU Lyric Display System
+Changes: 
+ lyricue-cvs (1:1.9.7cvs20071114) unstable; urgency=medium
+ .
+   * Sync for release of 1.9.7
+Files: 
+ 6214ce013d98dfa74e2eb9baf703bf1f 548 x11 optional lyricue-cvs_1.9.7cvs20071114.dsc
+ a18dd100eed4130e061d16e4c302320b 722621 x11 optional lyricue-cvs_1.9.7cvs20071114.tar.gz
+ 9ed5ee093f06b7b231c0d49d2fbf3a7a 164980 x11 optional lyricue-cvs_1.9.7cvs20071114_all.deb
+
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.6 (GNU/Linux)
+
+iD8DBQFHQR4ienvI4bc00fURAnwxAJ4mP3gcI7fDaxgC3Mu7jJUAp4kFGwCgmAO4
+XK0yKEe3Ikeje4RFyjSv8+s=
+=zOYo
+-----END PGP SIGNATURE-----

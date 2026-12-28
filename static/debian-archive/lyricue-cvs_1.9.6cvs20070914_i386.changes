@@ -1,0 +1,32 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+Format: 1.7
+Date: Fri, 14 September 2007 14:24:00 +1000
+Source: lyricue-cvs
+Binary: lyricue-cvs
+Architecture: source all
+Version: 1:1.9.6cvs20070914
+Distribution: unstable
+Urgency: low
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <chris@adebenham.com>
+Description: 
+ lyricue-cvs - The GNU Lyric Display System
+Changes: 
+ lyricue-cvs (1:1.9.6cvs20070914) unstable; urgency=low
+ .
+   * New option to lyricue_server commands
+   * New 'Add directory' function to import dir of images
+Files: 
+ 7867908699fe61d79fc7c92e1d2e71ca 548 x11 optional lyricue-cvs_1.9.6cvs20070914.dsc
+ 6fe71fba4c31ce9821c1f399d314fda8 715702 x11 optional lyricue-cvs_1.9.6cvs20070914.tar.gz
+ 9e02d945238d09ef72af01e97d1940e4 303858 x11 optional lyricue-cvs_1.9.6cvs20070914_all.deb
+
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.6 (GNU/Linux)
+
+iD8DBQFG6cTzenvI4bc00fURAqkMAJwJHQy7LT7So8p38yt6NJ3rm1KQSQCcDuFS
+kU66I3bDHYHHOzYsJGm1OM8=
+=YkDK
+-----END PGP SIGNATURE-----

@@ -1,0 +1,21 @@
+Format: 1.7
+Date: Mon, 29 Oct 2007 12:08:46 +1100
+Source: mtpsync
+Binary: mtpsync
+Architecture: source i386
+Version: 0.7-1
+Distribution: unstable
+Urgency: low
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <cjd@debenham.homeip.net>
+Description: 
+ mtpsync    - Utility to sync MTP devices with local directory
+Changes: 
+ mtpsync (0.7-1) unstable; urgency=low
+ .
+   * Initial release (Closes: #nnnn)  <nnnn is the bug number of your ITP>
+Files: 
+ ab6070998bf9669130359205356527a8 332 unknown extra mtpsync_0.7-1.dsc
+ 8482e39ae49c43e7aa71f36f7d704328 522918 unknown extra mtpsync_0.7.orig.tar.gz
+ ad22245a6f128300698e6ae1b132faa5 7805 unknown extra mtpsync_0.7-1.diff.gz
+ a8c0b6eed07193bc2329bdb28b9052e4 28860 unknown extra mtpsync_0.7-1_i386.deb

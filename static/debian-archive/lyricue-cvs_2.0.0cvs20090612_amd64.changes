@@ -1,0 +1,39 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+Format: 1.8
+Date: Fri, 12 June 2009 17:30:00 +1000
+Source: lyricue-cvs
+Binary: lyricue-cvs
+Architecture: source all
+Version: 1:2.0.0cvs20090612
+Distribution: unstable
+Urgency: low
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <chris@adebenham.com>
+Description: 
+ lyricue-cvs - The GNU Lyric Display System
+Changes: 
+ lyricue-cvs (1:2.0.0cvs20090612) unstable; urgency=low
+ .
+   * Make bible selection area handle resizes better
+Checksums-Sha1: 
+ 274114e9f0dbd875aa674d1cf8bb087280360ef6 786 lyricue-cvs_2.0.0cvs20090612.dsc
+ 88de28f288652ad54c5360980a22fc9cc15afe18 713071 lyricue-cvs_2.0.0cvs20090612.tar.gz
+ fa5457d0e8428fbfb7ea13b4966a9f74e5e3f0c7 171824 lyricue-cvs_2.0.0cvs20090612_all.deb
+Checksums-Sha256: 
+ e0785a5324be8ab73fb7af62951ad26a5a63d580799dfcc935970f23398e5e7c 786 lyricue-cvs_2.0.0cvs20090612.dsc
+ af5fe4f3d755a6ec6398466a1ce7183bd3d7c21df3b0bf3907cb4b30e19284d9 713071 lyricue-cvs_2.0.0cvs20090612.tar.gz
+ c4811c0157cab13212c25dac8cc8d4644ef7a525814c41290ffdbda6130612bb 171824 lyricue-cvs_2.0.0cvs20090612_all.deb
+Files: 
+ 81c0864449833f57c2b0e686cf305724 786 x11 optional lyricue-cvs_2.0.0cvs20090612.dsc
+ 6b7ecef287492b06d6484828e53ac3d2 713071 x11 optional lyricue-cvs_2.0.0cvs20090612.tar.gz
+ b1b503828f9666f3f3c6a31e6dae5b18 171824 x11 optional lyricue-cvs_2.0.0cvs20090612_all.deb
+
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.9 (GNU/Linux)
+
+iEYEARECAAYFAkoxqmsACgkQenvI4bc00fVV+ACgxbtYImmENEFj1+wYMObryikt
+OIsAoLABZ0IBqks4qAOK9EarrhbDQQst
+=umm/
+-----END PGP SIGNATURE-----

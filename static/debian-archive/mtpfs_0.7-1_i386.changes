@@ -1,0 +1,21 @@
+Format: 1.7
+Date: Mon, 29 Oct 2007 12:05:40 +1100
+Source: mtpfs
+Binary: mtpfs
+Architecture: source i386
+Version: 0.7-1
+Distribution: unstable
+Urgency: low
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <cjd@debenham.homeip.net>
+Description: 
+ mtpfs      - FUSE filesystem based on libmtp to provide access to MTP devices
+Changes: 
+ mtpfs (0.7-1) unstable; urgency=low
+ .
+   * Initial release (Closes: #nnnn)  <nnnn is the bug number of your ITP>
+Files: 
+ b44f7d008b39a308a96080a0d1d0e9a2 324 unknown extra mtpfs_0.7-1.dsc
+ 8d0762e67d73083f62d85b383c50e54d 227404 unknown extra mtpfs_0.7.orig.tar.gz
+ feecd47beb4cbb761a6880fd18f708f4 7803 unknown extra mtpfs_0.7-1.diff.gz
+ 53a6ca875dc9207ca160bbe017454d23 12852 unknown extra mtpfs_0.7-1_i386.deb

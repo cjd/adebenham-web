@@ -1,0 +1,40 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+Format: 1.8
+Date: Wed, 3 June 2009 17:30:00 +1000
+Source: lyricue-cvs
+Binary: lyricue-cvs
+Architecture: source all
+Version: 1:1.9.9cvs20090603
+Distribution: unstable
+Urgency: medium
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <chris@adebenham.com>
+Description: 
+ lyricue-cvs - The GNU Lyric Display System
+Changes: 
+ lyricue-cvs (1:1.9.9cvs20090603) unstable; urgency=medium
+ .
+   * Make current/previous background area be collapsable
+   * Fix canvas server loading
+Checksums-Sha1: 
+ 78bc8ff096be4162188be2f6ff08f1f8f628193e 786 lyricue-cvs_1.9.9cvs20090603.dsc
+ fefc5a6ff6ab0eeb5ece6fb4d8545b1ac6d8e3f3 734642 lyricue-cvs_1.9.9cvs20090603.tar.gz
+ 28a72a79ffc9d3dd1f1dcbef585fc64b8ddbe0e3 172290 lyricue-cvs_1.9.9cvs20090603_all.deb
+Checksums-Sha256: 
+ a31ac0ba3fa2430883dd0eab20ebb441b88c044bfd1f9ba78cb0c8a3e98b9ca3 786 lyricue-cvs_1.9.9cvs20090603.dsc
+ 8b1e899f7b25df0b57ecfb6f85480642f7c9953ad20359c961f40fc923e9d608 734642 lyricue-cvs_1.9.9cvs20090603.tar.gz
+ bdaed92e2ebd147d6cf05f60cc357e97191e1efb45467cbd91f603a5ede32252 172290 lyricue-cvs_1.9.9cvs20090603_all.deb
+Files: 
+ 844b244550f0486924c32a78c17a7f13 786 x11 optional lyricue-cvs_1.9.9cvs20090603.dsc
+ 6fd6b3c2a2d9e6745134ba9f17b8a583 734642 x11 optional lyricue-cvs_1.9.9cvs20090603.tar.gz
+ aeb94a1e447ff123cd52889e4a7fa1e0 172290 x11 optional lyricue-cvs_1.9.9cvs20090603_all.deb
+
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.9 (GNU/Linux)
+
+iEYEARECAAYFAkomD6cACgkQenvI4bc00fXg4QCcCcowOYtVaEiuKNRw0bjb/jtT
+P2MAoLitTYfra/mYRBB92mIu95HdD1+6
+=Mgt6
+-----END PGP SIGNATURE-----

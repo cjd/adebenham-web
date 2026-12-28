@@ -1,0 +1,21 @@
+Format: 1.7
+Date: Fri,  1 Jun 2007 16:29:49 +1000
+Source: mtpsync
+Binary: mtpsync
+Architecture: source i386
+Version: 0.6-1
+Distribution: unstable
+Urgency: low
+Maintainer: Chris Debenham <cjd@debenham.homeip.net>
+Changed-By: Chris Debenham <cjd@debenham.homeip.net>
+Description: 
+ mtpsync    - <insert up to 60 chars description>
+Changes: 
+ mtpsync (0.6-1) unstable; urgency=low
+ .
+   * Initial release (Closes: #nnnn)  <nnnn is the bug number of your ITP>
+Files: 
+ 26d851df4fb75f26ceaa51614fd737b2 336 unknown extra mtpsync_0.6-1.dsc
+ acd16b22ef02c6649240850173fc10c2 151308 unknown extra mtpsync_0.6.orig.tar.gz
+ be43ef735158f2c6b854280c4fad1111 7770 unknown extra mtpsync_0.6-1.diff.gz
+ 43fe4f0da4adb6db9990ae67b7b88d04 28772 unknown extra mtpsync_0.6-1_i386.deb

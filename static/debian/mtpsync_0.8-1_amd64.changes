@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+Format: 1.8
+Date: Wed, 22 Apr 2009 15:17:55 +1000
+Source: mtpsync
+Binary: mtpsync
+Architecture: source amd64
+Version: 0.8-1
+Distribution: unstable
+Urgency: low
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <chris@adebenham.com>
+Description: 
+ mtpsync    - <insert up to 60 chars description>
+Changes: 
+ mtpsync (0.8-1) unstable; urgency=low
+ .
+   * Initial release (Closes: #nnnn)  <nnnn is the bug number of your ITP>
+Checksums-Sha1: 
+ 36378e3e02fe463d12e859d61e6963489cb7b282 997 mtpsync_0.8-1.dsc
+ 9a88dba79f7b79de67e52a9fa1d36532f7df3322 565616 mtpsync_0.8.orig.tar.gz
+ dfe596269c8d59e987cbb2d9ad98a0f0f9eab862 12399 mtpsync_0.8-1.diff.gz
+ 9a8004ee37f86aefa3fba6daebc21b74ae1134d0 30794 mtpsync_0.8-1_amd64.deb
+Checksums-Sha256: 
+ dd57760515bb29eaa3f0f08f366adef634cf3264636602914edaa943cae7b830 997 mtpsync_0.8-1.dsc
+ 92e7272a18d7a2d9fb7f6a7d77119d8622c80097a4543a92c9d687725baa8fc6 565616 mtpsync_0.8.orig.tar.gz
+ d8fef0b2e26e94a5d9545c4549693cb7b2134b4aa3b03aef235bc26fbf25331b 12399 mtpsync_0.8-1.diff.gz
+ 8463b55b98447400b509ccbfa7c41de0d4a43c9e9802f17af757a97152b5fbe0 30794 mtpsync_0.8-1_amd64.deb
+Files: 
+ ae5de8aac8f2a723a1bcdfcc62535bed 997 unknown extra mtpsync_0.8-1.dsc
+ 918bb4ca8e29d01efe6e881bdb9ce222 565616 unknown extra mtpsync_0.8.orig.tar.gz
+ b764e92056ef0fe389d4b26676edded1 12399 unknown extra mtpsync_0.8-1.diff.gz
+ 8db70ec6f7009be2a458d89bc0f787e9 30794 unknown extra mtpsync_0.8-1_amd64.deb
+
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.9 (GNU/Linux)
+
+iEYEARECAAYFAknuqLkACgkQenvI4bc00fWQYgCfbPtOlmUnGM0wmMLGrOJQZBD2
+y+QAniC8JFcPOTzoDJXQqKOUFvN9d9ZV
+=Aw3i
+-----END PGP SIGNATURE-----

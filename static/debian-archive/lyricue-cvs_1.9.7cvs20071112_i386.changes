@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+Format: 1.7
+Date: Mon, 12 November 2007 17:30:00 +1000
+Source: lyricue-cvs
+Binary: lyricue-cvs
+Architecture: source all
+Version: 1:1.9.7cvs20071112
+Distribution: unstable
+Urgency: medium
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <chris@adebenham.com>
+Description: 
+ lyricue-cvs - The GNU Lyric Display System
+Changes: 
+ lyricue-cvs (1:1.9.7cvs20071112) unstable; urgency=medium
+ .
+   * Changed default to give full access if no permissions set in access.conf
+   * Change background association handling
+   * Disable X-server screensaver when lyricue_server runs
+   * Allow disabling of Tray Icons
+Files: 
+ 940995711261cdff1f45d9d0d0454b07 548 x11 optional lyricue-cvs_1.9.7cvs20071112.dsc
+ 69f44c44a9b27e88a2f53642e7a69737 722577 x11 optional lyricue-cvs_1.9.7cvs20071112.tar.gz
+ b6ca2f43d51765f88644c50b8584584d 163942 x11 optional lyricue-cvs_1.9.7cvs20071112_all.deb
+
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.6 (GNU/Linux)
+
+iD8DBQFHN91fenvI4bc00fURAoFqAKDnsSia3x2ejNTOjYB5I39ZdunyigCfQBk9
+5eAqzauFMMhv9zhlBqZ8ENY=
+=+0NY
+-----END PGP SIGNATURE-----

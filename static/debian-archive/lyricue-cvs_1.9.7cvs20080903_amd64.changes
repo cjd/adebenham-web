@@ -1,0 +1,43 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+Format: 1.8
+Date: Wed, 3 Septemper 2008 17:30:00 +1000
+Source: lyricue-cvs
+Binary: lyricue-cvs
+Architecture: source all
+Version: 1:1.9.7cvs20080903
+Distribution: unstable
+Urgency: high
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <chris@adebenham.com>
+Description: 
+ lyricue-cvs - The GNU Lyric Display System
+Changes: 
+ lyricue-cvs (1:1.9.7cvs20080903) unstable; urgency=high
+ .
+   * Fix playlist query that was missing playlists
+   * Make images in server display at right aspect ratio
+   * Fix for bible verse stuff failing when no bible selected
+   * Fix line on top and left of screen
+   * Update translations
+Checksums-Sha1: 
+ ab924d4f72bea3b5c3d5e356af81fe6db3bc4367 786 lyricue-cvs_1.9.7cvs20080903.dsc
+ 97b5e2654a9ed919ef784c5ea85b4ccc127b8e2d 730052 lyricue-cvs_1.9.7cvs20080903.tar.gz
+ ca69d191825d6c6eab6035ed677b7635f5480620 165470 lyricue-cvs_1.9.7cvs20080903_all.deb
+Checksums-Sha256: 
+ fb34d18f019cab89c29cfa86ba733d3bfeca5d94d138417baf5b6b165334b301 786 lyricue-cvs_1.9.7cvs20080903.dsc
+ 3da0dc17c9329d14f485ebb04dd2d1b996e77b6feb881987f98f26d5e192bce5 730052 lyricue-cvs_1.9.7cvs20080903.tar.gz
+ 489ed51fdd6fcbeadc61bf765dafb6d187b30fdd7738ffda3c32460d25a6259f 165470 lyricue-cvs_1.9.7cvs20080903_all.deb
+Files: 
+ d8a62c3baf0210db0826d3182edb8685 786 x11 optional lyricue-cvs_1.9.7cvs20080903.dsc
+ 867254b084ec46a863b271dbae25cb7c 730052 x11 optional lyricue-cvs_1.9.7cvs20080903.tar.gz
+ 2a2b200601d6738166996566a035b936 165470 x11 optional lyricue-cvs_1.9.7cvs20080903_all.deb
+
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.9 (GNU/Linux)
+
+iEYEARECAAYFAki+ILcACgkQenvI4bc00fWwmQCgqXQBEKt4zGp6rX4cOjGe9t8S
+ZSgAoOoobFEMOqwwEoVbpjV6Rx1UIe0G
+=garo
+-----END PGP SIGNATURE-----

@@ -1,0 +1,28 @@
+Format: 1.8
+Date: Tue, 05 May 2009 17:30:00 +1000
+Source: lyricue-cvs
+Binary: lyricue-cvs
+Architecture: source all
+Version: 1:1.9.9cvs20090505
+Distribution: unstable
+Urgency: high
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <chris@adebenham.com>
+Description: 
+ lyricue-cvs - The GNU Lyric Display System
+Changes: 
+ lyricue-cvs (1:1.9.9cvs20090505) unstable; urgency=high
+ .
+   * Live video view
+Checksums-Sha1: 
+ 37f7054548bd4d966c826a2d7f2a535972d5f5d6 541 lyricue-cvs_1.9.9cvs20090505.dsc
+ 88e041185374ce5a19ddcfd1a109c9cbc4100034 714388 lyricue-cvs_1.9.9cvs20090505.tar.gz
+ f42ddd916475f0a964aeb1932e305595f472d05a 170680 lyricue-cvs_1.9.9cvs20090505_all.deb
+Checksums-Sha256: 
+ c89c64f99432346ce6481760bbe40c27fc2eee83b7f2be9e713f7c1dc03736d6 541 lyricue-cvs_1.9.9cvs20090505.dsc
+ 0d8d4bd7117d1c0b5df916e07447bd710fc501e47931d535f7ad567bcf22ba85 714388 lyricue-cvs_1.9.9cvs20090505.tar.gz
+ d2ae31d3e598b88992ed4a0ce446a3b3b278e7e4bb4672a6da857a28a360d4f7 170680 lyricue-cvs_1.9.9cvs20090505_all.deb
+Files: 
+ ad7fa04d2cbc893b518d7a6de8016e5b 541 x11 optional lyricue-cvs_1.9.9cvs20090505.dsc
+ 3b649a0ce1f862e2ba5a9192bcdbfc70 714388 x11 optional lyricue-cvs_1.9.9cvs20090505.tar.gz
+ 7db1a5035f37ae59e729bfcacfa4a95d 170680 x11 optional lyricue-cvs_1.9.9cvs20090505_all.deb

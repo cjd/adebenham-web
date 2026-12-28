@@ -1,0 +1,43 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+Format: 1.8
+Date: Tue, 2 June 2009 17:30:00 +1000
+Source: lyricue-cvs
+Binary: lyricue-cvs
+Architecture: source all
+Version: 1:1.9.9cvs20090602
+Distribution: unstable
+Urgency: medium
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <chris@adebenham.com>
+Description: 
+ lyricue-cvs - The GNU Lyric Display System
+Changes: 
+ lyricue-cvs (1:1.9.9cvs20090602) unstable; urgency=medium
+ .
+   * UI update - make available songs be a page in a notebook, move backgrounds
+     to notebook tab and add images as a tab
+   * Update glade file for glade-3
+   * Put header/footer in right position when in miniserv mode
+   * Remove 'blip' from when a video loops
+Checksums-Sha1: 
+ 0c4136cb88590581f6e90861057484240444f4e9 786 lyricue-cvs_1.9.9cvs20090602.dsc
+ 10a58cea42e51f3ebd92394aa23d4cb66f0e1d8c 757588 lyricue-cvs_1.9.9cvs20090602.tar.gz
+ c75bd5af3c654766ba2f3a01b10014251e1a719c 171924 lyricue-cvs_1.9.9cvs20090602_all.deb
+Checksums-Sha256: 
+ 9fe9649551edca7fb559609530d1fa1aa0d92d4950085fd9fdef45727af0ff9d 786 lyricue-cvs_1.9.9cvs20090602.dsc
+ 0cd738595b618308c5ca51db8ea21b2ea675413c475bc167712ca186a27902ec 757588 lyricue-cvs_1.9.9cvs20090602.tar.gz
+ 77cf87428d8327cbeb842d78d7ba8a53a2612d233ce0ab0c935d928d8100609a 171924 lyricue-cvs_1.9.9cvs20090602_all.deb
+Files: 
+ b45980eb5613ebf8a19abb8176ef06f4 786 x11 optional lyricue-cvs_1.9.9cvs20090602.dsc
+ 5c56ce809a39a9f6f255ad5e70c3863b 757588 x11 optional lyricue-cvs_1.9.9cvs20090602.tar.gz
+ 86fc6ada0b9025b4ea07245d601ec772 171924 x11 optional lyricue-cvs_1.9.9cvs20090602_all.deb
+
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.9 (GNU/Linux)
+
+iEYEARECAAYFAkokxSgACgkQenvI4bc00fUvdgCgiu15HtpOc/y1tt7BWQpZDFsx
+qFoAoIb7DbVZpg0xbhB2dK1JshngqFMD
+=Up41
+-----END PGP SIGNATURE-----

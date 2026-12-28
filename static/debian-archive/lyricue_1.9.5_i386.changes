@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+Format: 1.7
+Date: Fri, 20 Apr 2007 11:00:00 +1000
+Source: lyricue
+Binary: lyricue
+Architecture: source all
+Version: 1:1.9.5
+Distribution: unstable
+Urgency: medium
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <chris@adebenham.com>
+Description: 
+ lyricue    - The GNU Lyric Display System
+Changes: 
+ lyricue (1:1.9.5) unstable; urgency=medium
+ .
+   * Release 1.9.5
+Files: 
+ aec717a91a6bb8ef79934a43cbc2264d 514 x11 optional lyricue_1.9.5.dsc
+ eade2413ee0a2ded48b872388d65febd 657379 x11 optional lyricue_1.9.5.tar.gz
+ 17bc1cf2693ad319ad6d3205d19a4665 301344 x11 optional lyricue_1.9.5_all.deb
+
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.6 (GNU/Linux)
+
+iD8DBQFGKb5DenvI4bc00fURAtmdAJ4/8cBCiJtXhZzvnc3JfM7lztaYeQCcDzYc
+FxdQiRtCNHeCeAcB5tfJRdw=
+=ZUon
+-----END PGP SIGNATURE-----

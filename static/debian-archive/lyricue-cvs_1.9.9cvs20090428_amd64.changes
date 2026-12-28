@@ -1,0 +1,29 @@
+Format: 1.8
+Date: Tue, 28 April 2009 21:09:00 +1000
+Source: lyricue-cvs
+Binary: lyricue-cvs
+Architecture: source all
+Version: 1:1.9.9cvs20090428
+Distribution: unstable
+Urgency: low
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <chris@adebenham.com>
+Description: 
+ lyricue-cvs - The GNU Lyric Display System
+Changes: 
+ lyricue-cvs (1:1.9.9cvs20090428) unstable; urgency=low
+ .
+   * Add option to apply a transition to entire playlist
+   * Make 'Fade' the default transition
+Checksums-Sha1: 
+ 26d926345194b53718b4c41606324f07ebc07d78 786 lyricue-cvs_1.9.9cvs20090428.dsc
+ 3344fc985a5291b4bfe47abde311123431676558 719504 lyricue-cvs_1.9.9cvs20090428.tar.gz
+ d53c5a3d77929bca8a7907ffeb26d384ea2bbf39 168906 lyricue-cvs_1.9.9cvs20090428_all.deb
+Checksums-Sha256: 
+ 6b1f039dde2ac50c0256bba568beb098ec795fb7f5919b64d2b14e76eb7e3f19 786 lyricue-cvs_1.9.9cvs20090428.dsc
+ 212a62fad1c3d69c7f1f46b87f15d3f4f9bcd34bfb36194a4ac27ebb8561f8e3 719504 lyricue-cvs_1.9.9cvs20090428.tar.gz
+ f9a95d1dc0b8d4fb3fa6f47524d2559cd1dd3fe89871d6524a97548dc9a0412d 168906 lyricue-cvs_1.9.9cvs20090428_all.deb
+Files: 
+ b8e614bf7a0c0bc29c76eaf1f2f0d618 786 x11 optional lyricue-cvs_1.9.9cvs20090428.dsc
+ 8b01950d8a2101561e95341289ebd96c 719504 x11 optional lyricue-cvs_1.9.9cvs20090428.tar.gz
+ 2e9791ba43d74cb0450493aa6b55f60a 168906 x11 optional lyricue-cvs_1.9.9cvs20090428_all.deb

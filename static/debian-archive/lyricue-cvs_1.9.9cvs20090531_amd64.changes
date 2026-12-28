@@ -1,0 +1,40 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+Format: 1.8
+Date: Sun, 31 May 2009 17:30:00 +1000
+Source: lyricue-cvs
+Binary: lyricue-cvs
+Architecture: source all
+Version: 1:1.9.9cvs20090531
+Distribution: unstable
+Urgency: low
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <chris@adebenham.com>
+Description: 
+ lyricue-cvs - The GNU Lyric Display System
+Changes: 
+ lyricue-cvs (1:1.9.9cvs20090531) unstable; urgency=low
+ .
+   * Only limit server size if in miniserv mode
+   * Sublists were not being named correctly with importing a directory
+Checksums-Sha1: 
+ 2afc2b0da4cbf3a6782f7f87f2b214254bf6e1a6 786 lyricue-cvs_1.9.9cvs20090531.dsc
+ 8777ae690b695dd60f592ce38f7144d507569493 763256 lyricue-cvs_1.9.9cvs20090531.tar.gz
+ 217a464ce90cd51dcdf51fc9dd0c854b5b976b73 178322 lyricue-cvs_1.9.9cvs20090531_all.deb
+Checksums-Sha256: 
+ 46b2f0962857c1531eebc06296795b786fab3d73fc96c86650be51fffa8ba766 786 lyricue-cvs_1.9.9cvs20090531.dsc
+ 816ded408078acaa59d80254be7e0f42e642832e0e0ac784feee62b99d4a53b2 763256 lyricue-cvs_1.9.9cvs20090531.tar.gz
+ ae427229757af84e2c5caccb2c53ec77881f33d969683066475e03f817b61277 178322 lyricue-cvs_1.9.9cvs20090531_all.deb
+Files: 
+ d10f064058f503252412e2553a2e9fdf 786 x11 optional lyricue-cvs_1.9.9cvs20090531.dsc
+ 79de82b71955ebd3b6d06affa7b68ea4 763256 x11 optional lyricue-cvs_1.9.9cvs20090531.tar.gz
+ ffd0f15d40cc3b6384cfeb28ce2d93cc 178322 x11 optional lyricue-cvs_1.9.9cvs20090531_all.deb
+
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.9 (GNU/Linux)
+
+iEYEARECAAYFAkoiJTMACgkQenvI4bc00fWiQQCeLS5mz69B4UfLUcgcgpB9PXG+
+pT0An2O5qtK01/GoRP6mPcUYR2PZO8hn
+=KRWV
+-----END PGP SIGNATURE-----

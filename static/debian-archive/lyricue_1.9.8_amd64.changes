@@ -1,0 +1,39 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+Format: 1.8
+Date: Fri, 3 October 2008 17:30:00 +1000
+Source: lyricue
+Binary: lyricue
+Architecture: source all
+Version: 1:1.9.8
+Distribution: unstable
+Urgency: low
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <chris@adebenham.com>
+Description: 
+ lyricue    - The GNU Lyric Display System
+Changes: 
+ lyricue (1:1.9.8) unstable; urgency=low
+ .
+   * Release of 1.9.8
+Checksums-Sha1: 
+ d2bccc7d46aa4ed8eab10cd543194e467517ba49 722 lyricue_1.9.8.dsc
+ 96b374a431a90da62efa136a37a6bbf5fc2aaae6 363683 lyricue_1.9.8.tar.gz
+ bbbc7343f49aef6a4408ead8ec9e8d9d4b464a3f 165866 lyricue_1.9.8_all.deb
+Checksums-Sha256: 
+ cab8c23ec3fe6bb382d8c060e0f3ee84c96697a21ea20e8b62edfe3381d74de0 722 lyricue_1.9.8.dsc
+ c6f014708b8e82ee40ebe59a01a399865c1bd0d74f89457a0a8b6aec69853dd5 363683 lyricue_1.9.8.tar.gz
+ 3c2075a2621a28328f4c950bedd6000040ce3a4b8550d4e7b304c01ee9123bee 165866 lyricue_1.9.8_all.deb
+Files: 
+ a97a9c11b05f898646ecd0ab23046cd3 722 x11 optional lyricue_1.9.8.dsc
+ 72a371614a6ca81df56329273cc634a1 363683 x11 optional lyricue_1.9.8.tar.gz
+ a8d641f91b9ed95ea7aedce7358997cc 165866 x11 optional lyricue_1.9.8_all.deb
+
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.9 (GNU/Linux)
+
+iEYEARECAAYFAkjliDMACgkQenvI4bc00fXlZgCglLt7tL1vHgWbRPqMFOhnrE6p
+cEUAoN80sjdAijijePnw4GGH8COqYehP
+=S71c
+-----END PGP SIGNATURE-----

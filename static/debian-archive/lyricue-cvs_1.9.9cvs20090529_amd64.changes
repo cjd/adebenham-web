@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+Format: 1.8
+Date: Fri, 29 May 2009 17:30:00 +1000
+Source: lyricue-cvs
+Binary: lyricue-cvs
+Architecture: source all
+Version: 1:1.9.9cvs20090529
+Distribution: unstable
+Urgency: low
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <chris@adebenham.com>
+Description: 
+ lyricue-cvs - The GNU Lyric Display System
+Changes: 
+ lyricue-cvs (1:1.9.9cvs20090529) unstable; urgency=low
+ .
+   * Depreciate canvas/simple server
+   * Add import of ppt, odp and pdf presentations via "Add File"
+   * Fix playlist display of image names
+   * Fix choose playlist dialog to not show sublists
+Checksums-Sha1: 
+ cb551e5902959f66512ecab54ed2b4bae7e958d9 786 lyricue-cvs_1.9.9cvs20090529.dsc
+ fa4414cd25d3ec13908f2cc85671474cc75f18d8 762834 lyricue-cvs_1.9.9cvs20090529.tar.gz
+ 85ebe4c6c753f77fb69400c77c8317155f8f0cd4 178020 lyricue-cvs_1.9.9cvs20090529_all.deb
+Checksums-Sha256: 
+ b62131d546548095a8a5db7b0ddb9bbc8a574f74c8e598650cef54c29852acb9 786 lyricue-cvs_1.9.9cvs20090529.dsc
+ 3d3878b6a4cfa92b93a61cbf33e1a18f17ebec902f1f077628e419455f1a710c 762834 lyricue-cvs_1.9.9cvs20090529.tar.gz
+ e53f8b142c493e31835d1a8cafb5d31b9d658e3fa4cbc48c2c5d95cb9960c3fe 178020 lyricue-cvs_1.9.9cvs20090529_all.deb
+Files: 
+ fa2b44dea1c3da9c91cdf27aaa2e039f 786 x11 optional lyricue-cvs_1.9.9cvs20090529.dsc
+ 7cf989e91de8e6abff1713e8b5fff613 762834 x11 optional lyricue-cvs_1.9.9cvs20090529.tar.gz
+ c0a59a7cf381144a2c069e1f539d32fa 178020 x11 optional lyricue-cvs_1.9.9cvs20090529_all.deb
+
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.9 (GNU/Linux)
+
+iEYEARECAAYFAkofnRoACgkQenvI4bc00fU+jgCeJI82i3XN3wiZ1NMa74qPbNET
+FnMAoMKdbSPDhIDEDqf/8LhllQ2zJFtO
+=Tiee
+-----END PGP SIGNATURE-----

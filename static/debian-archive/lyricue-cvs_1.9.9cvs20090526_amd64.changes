@@ -1,0 +1,41 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+Format: 1.8
+Date: Tue, 24 May 2009 18:30:00 +1000
+Source: lyricue-cvs
+Binary: lyricue-cvs
+Architecture: source all
+Version: 1:1.9.9cvs20090526
+Distribution: unstable
+Urgency: low
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <chris@adebenham.com>
+Description: 
+ lyricue-cvs - The GNU Lyric Display System
+Changes: 
+ lyricue-cvs (1:1.9.9cvs20090526) unstable; urgency=low
+ .
+   * Make it so videos loop if they are being used as a background,
+     but not if displaying as playlist item
+   * Fix preferences dialog so changing items actually takes effect
+Checksums-Sha1: 
+ d93ad1ebd50161589785115dd2c577c6a0fae338 786 lyricue-cvs_1.9.9cvs20090526.dsc
+ 21779f6e174f36fd855eacbfd172f6acef5e0c5f 758258 lyricue-cvs_1.9.9cvs20090526.tar.gz
+ adaff0e533068c705f9793ce83bf346327035d1d 176614 lyricue-cvs_1.9.9cvs20090526_all.deb
+Checksums-Sha256: 
+ 9e2c24394102975d88c92ddc9d5ac4be1a62efa454994033af3d5772e0cc40b5 786 lyricue-cvs_1.9.9cvs20090526.dsc
+ 72b280c0e4651a9499b753d33b10ac490ee432705b8bc5f5eebd671ca3cb0a4b 758258 lyricue-cvs_1.9.9cvs20090526.tar.gz
+ 9be864d3799f2a457753558c585f68ef8c4ccd327f91776f2f41c3e8bd18015f 176614 lyricue-cvs_1.9.9cvs20090526_all.deb
+Files: 
+ f490f09260891078cff3c97ed742e7a2 786 x11 optional lyricue-cvs_1.9.9cvs20090526.dsc
+ 47482f42c67e435802a90b9bca72e5e8 758258 x11 optional lyricue-cvs_1.9.9cvs20090526.tar.gz
+ 8c951198ade647444637e9af8693a573 176614 x11 optional lyricue-cvs_1.9.9cvs20090526_all.deb
+
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.9 (GNU/Linux)
+
+iEYEARECAAYFAkobp2kACgkQenvI4bc00fVhpgCgwHoH2oJYMfjEduUBOBsO3M/t
+CcUAnRy/PD4lsnRGvRivLDanBGWXr+sQ
+=1dKh
+-----END PGP SIGNATURE-----

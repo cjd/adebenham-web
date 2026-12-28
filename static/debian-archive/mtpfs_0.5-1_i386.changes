@@ -1,0 +1,21 @@
+Format: 1.7
+Date: Mon, 21 May 2007 14:46:34 +1000
+Source: mtpfs
+Binary: mtpfs
+Architecture: source i386
+Version: 0.5-1
+Distribution: unstable
+Urgency: low
+Maintainer: Chris Debenham <cjd@debenham.homeip.net>
+Changed-By: Chris Debenham <cjd@debenham.homeip.net>
+Description: 
+ mtpfs      - <insert up to 60 chars description>
+Changes: 
+ mtpfs (0.5-1) unstable; urgency=low
+ .
+   * Initial release (Closes: #nnnn)  <nnnn is the bug number of your ITP>
+Files: 
+ 3aa92a7374e72042c692b7efac59bea4 328 unknown extra mtpfs_0.5-1.dsc
+ e461f12fbb1cddea8bb285002d29d547 89352 unknown extra mtpfs_0.5.orig.tar.gz
+ 69503efe55740d5b20d1f6ecd65a638a 31161 unknown extra mtpfs_0.5-1.diff.gz
+ 63cc8095b4b223b2cc86b56285ae3480 15932 unknown extra mtpfs_0.5-1_i386.deb

@@ -1,0 +1,39 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+
+Format: 1.8
+Date: Sun, 7 June 2009 17:30:00 +1000
+Source: lyricue-cvs
+Binary: lyricue-cvs
+Architecture: source all
+Version: 1:1.9.9cvs20090607
+Distribution: unstable
+Urgency: medium
+Maintainer: Chris Debenham <chris@adebenham.com>
+Changed-By: Chris Debenham <chris@adebenham.com>
+Description: 
+ lyricue-cvs - The GNU Lyric Display System
+Changes: 
+ lyricue-cvs (1:1.9.9cvs20090607) unstable; urgency=medium
+ .
+   * Move bible navigator/dialog to a tab
+Checksums-Sha1: 
+ 0e580f9b48f6ab29e0c563e7e61bf3169eb5c97a 786 lyricue-cvs_1.9.9cvs20090607.dsc
+ 491e69b3ed800d6a04a0e2db68cb0d7be23759c9 716692 lyricue-cvs_1.9.9cvs20090607.tar.gz
+ b2ec3f189f4101bef719b9cc63c7d8db3e291fcd 171294 lyricue-cvs_1.9.9cvs20090607_all.deb
+Checksums-Sha256: 
+ 03f0bab8dc8162221f0be7612009facce7634a9cf6f998f87826ee85fffa179f 786 lyricue-cvs_1.9.9cvs20090607.dsc
+ 0da85ed15addd6f265da0a089286590bea2044af9cdd577ab5c0ee5985f41260 716692 lyricue-cvs_1.9.9cvs20090607.tar.gz
+ 928960fbf1fb3376d019a52fe698534ee327a5cbf8f37c7bd8164484af569aee 171294 lyricue-cvs_1.9.9cvs20090607_all.deb
+Files: 
+ 9b150a9b61e95b77af92c318146b7e02 786 x11 optional lyricue-cvs_1.9.9cvs20090607.dsc
+ 71c982b3ec17a8cf7a43f021e459eb00 716692 x11 optional lyricue-cvs_1.9.9cvs20090607.tar.gz
+ 3a4de0e1d2ab0e3207a8f5441589a8d2 171294 x11 optional lyricue-cvs_1.9.9cvs20090607_all.deb
+
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.9 (GNU/Linux)
+
+iEYEARECAAYFAkoroDwACgkQenvI4bc00fUcYACfUqB3Ajgk55DQpQUMh+nnSlNP
+2+oAoKJVr67vcOwrfypHAMSd/h5LNq8a
+=io2o
+-----END PGP SIGNATURE-----
