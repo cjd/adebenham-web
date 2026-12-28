@@ -31,6 +31,7 @@ params:
   readmore: true
   logo:
     image: /images/DE_Logo.png
+    title: false
   style:
     vars:
       highlightColor: "#8888FF"

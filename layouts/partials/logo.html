@@ -1,4 +1,7 @@
-{{- $logoTitle := .Site.Params.logo.title | default .Site.Title -}}
+{{- $logoTitle := .Site.Title -}}
+{{- if isset .Site.Params.logo "title" -}}
+	{{- $logoTitle = .Site.Params.logo.title -}}
+{{- end -}}
 {{- $logoSubtitle := .Site.Params.logo.subtitle | default .Site.Params.subtitle -}}
 {{- $logoImage := .Site.Params.logo.image -}}
 
@@ -7,7 +10,7 @@
 	{{- $logoMix := and $logoImage $logoTitle -}}
 
 	<div class="logo{{ with $logoMix }} logo--mixed{{ end }}">
-		<a class="logo__link" href="{{ "" | relLangURL }}"{{ with $logoTitle }} title="{{ . }}"{{ end }} rel="home">
+		<a class="logo__link" href="{{ "" | relLangURL }}" title="{{ .Site.Title }}" rel="home">
 			{{ with $logoImage -}}
 				<div class="logo__item logo__imagebox">
 					<img class="logo__img" alt="{{ site.Title }}" src="{{ . | relURL }}">
